@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 248" width="1300" height="248" role="img" aria-labelledby="title desc">
-  <title id="title">shell-echo · Composable Open-Source AI Agent &amp; Browser Infrastructure</title>
-  <desc id="desc">shell-echo ecosystem header showcasing Veronica, Sandbox, Browser Client, and Docs Portal.</desc>
+  <title id="title">shell-echo · Composable Open-Source Infrastructure for AI Agents</title>
+  <desc id="desc">shell-echo ecosystem header showcasing Veronica, Sandbox, and Browser Client.</desc>
   <style>
     @keyframes beam {
       0% { transform: translateX(-380px); opacity: 0; }
@@ -23,10 +23,9 @@
     .beam { animation: beam 7s cubic-bezier(.4, 0, .2, 1) infinite; }
     .led { animation: led 2.8s ease-in-out infinite; }
     .accent-line { transform-box: fill-box; transform-origin: left center; animation: accentLine 5.5s ease-in-out infinite; }
-    .p1 { animation: chipPulse 8s ease-in-out infinite 0s; }
-    .p2 { animation: chipPulse 8s ease-in-out infinite 2s; }
-    .p3 { animation: chipPulse 8s ease-in-out infinite 4s; }
-    .p4 { animation: chipPulse 8s ease-in-out infinite 6s; }
+    .p1 { animation: chipPulse 6s ease-in-out infinite 0s; }
+    .p2 { animation: chipPulse 6s ease-in-out infinite 2s; }
+    .p3 { animation: chipPulse 6s ease-in-out infinite 4s; }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
@@ -110,40 +109,34 @@
     <text x="466" y="57" fill="#71717a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="2.1">ECOSYSTEM  <tspan fill="#38bdf8">/</tspan>  AI AGENT &amp; BROWSER INFRASTRUCTURE</text>
     <text x="1256" y="57" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" letter-spacing="1.2">PYTHON · GO · TS</text>
 
-    <!-- Main Bilingual Mission -->
-    <text x="466" y="104" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="28.5" font-weight="700" letter-spacing="-0.3">面向生产级 AI Agent 的可组合开源基础设施。</text>
+    <!-- Main Mission -->
+    <text x="466" y="103" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="27.5" font-weight="700" letter-spacing="-0.55">Composable Open-Source Infrastructure for AI Agents.</text>
     <rect class="accent-line" x="466" y="115" width="142" height="2.2" rx="1.1" fill="#38bdf8"/>
-    <text x="466" y="144" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="400">Composable, self-hosted systems for agent governance, zero-trust sandboxes &amp; browser clients.</text>
+    <text x="466" y="144" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="400">Self-hosted systems for agent governance, zero-trust sandboxes &amp; browser clients.</text>
 
-    <!-- MODULE INDEX STRIP (5 aligned machined slots, x=466..1256, total 790px) -->
-    <!-- Slot 01: x=466 w=148 -->
+    <!-- MODULE INDEX STRIP (4 rebalanced machined slots, x=466..1256, total 790px) -->
+    <!-- Slot 01: x=466 w=182 -->
     <g>
-      <rect x="466" y="172" width="148" height="36" rx="8" fill="#141419" stroke="#27272a" stroke-width="1"/>
-      <rect class="p1" x="480" y="186" width="8" height="8" rx="2" fill="#38bdf8"/>
-      <text x="497" y="194" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="0.7">01 VERONICA</text>
+      <rect x="466" y="172" width="182" height="36" rx="8" fill="#141419" stroke="#27272a" stroke-width="1"/>
+      <rect class="p1" x="506" y="186" width="8" height="8" rx="2" fill="#38bdf8"/>
+      <text x="524" y="194" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="0.7">01 VERONICA</text>
     </g>
-    <!-- Slot 02: x=624 w=140 -->
+    <!-- Slot 02: x=662 w=174 -->
     <g>
-      <rect x="624" y="172" width="140" height="36" rx="8" fill="#141419" stroke="#27272a" stroke-width="1"/>
-      <rect class="p2" x="638" y="186" width="8" height="8" rx="2" fill="#10b981"/>
-      <text x="655" y="194" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="0.7">02 SANDBOX</text>
+      <rect x="662" y="172" width="174" height="36" rx="8" fill="#141419" stroke="#27272a" stroke-width="1"/>
+      <rect class="p2" x="702" y="186" width="8" height="8" rx="2" fill="#10b981"/>
+      <text x="720" y="194" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="0.7">02 SANDBOX</text>
     </g>
-    <!-- Slot 03: x=774 w=192 -->
+    <!-- Slot 03: x=850 w=228 -->
     <g>
-      <rect x="774" y="172" width="192" height="36" rx="8" fill="#141419" stroke="#27272a" stroke-width="1"/>
-      <rect class="p3" x="788" y="186" width="8" height="8" rx="2" fill="#94a3b8"/>
-      <text x="805" y="194" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="0.7">03 BROWSER CLIENT</text>
+      <rect x="850" y="172" width="228" height="36" rx="8" fill="#141419" stroke="#27272a" stroke-width="1"/>
+      <rect class="p3" x="893" y="186" width="8" height="8" rx="2" fill="#94a3b8"/>
+      <text x="911" y="194" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="0.7">03 BROWSER CLIENT</text>
     </g>
-    <!-- Slot 04: x=976 w=156 -->
+    <!-- Slot +: x=1092 w=164 -->
     <g>
-      <rect x="976" y="172" width="156" height="36" rx="8" fill="#141419" stroke="#27272a" stroke-width="1"/>
-      <rect class="p4" x="990" y="186" width="8" height="8" rx="2" fill="#e4e4e7"/>
-      <text x="1007" y="194" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="0.7">04 DOCS PORTAL</text>
-    </g>
-    <!-- Slot +: x=1142 w=114 -->
-    <g>
-      <rect x="1142" y="172" width="114" height="36" rx="8" fill="none" stroke="#3f3f46" stroke-width="1" stroke-dasharray="4 3"/>
-      <text x="1199" y="194" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">+ NEXT</text>
+      <rect x="1092" y="172" width="164" height="36" rx="8" fill="none" stroke="#3f3f46" stroke-width="1" stroke-dasharray="4 3"/>
+      <text x="1174" y="194" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">+ NEXT</text>
     </g>
   </g>
 

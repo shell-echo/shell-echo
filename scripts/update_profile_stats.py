@@ -29,7 +29,6 @@ FEATURED_REPOS = [
         "Client Surface",
         "https://shell-echo.github.io/browser-client/",
     ),
-    ("shell-echo.github.io", "Docs Portal", "https://shell-echo.github.io/"),
 ]
 
 SECONDARY_REPOS = [
@@ -38,6 +37,15 @@ SECONDARY_REPOS = [
     "aliyun-number-auth",
     "python-server-template",
 ]
+
+# Explicit English descriptions for repositories whose GitHub metadata is non-English.
+SUMMARY_OVERRIDES = {
+    "aliyun-number-auth": "Flutter plugin for Alibaba Cloud Number Auth SDK",
+}
+
+CORE_SYSTEMS_BADGE_RE = re.compile(
+    r"(https://img\.shields\.io/badge/Core_Systems-)\d+(_Active-[^\"']+\" alt=\")\d+( Active Systems\")"
+)
 
 
 def fetch_json(url: str, token: str | None = None) -> dict | list:
@@ -88,13 +96,20 @@ def build_table(repos_by_name: dict[str, dict], total_docs: int | None) -> str:
             continue
         lang = meta.get("language") or "—"
         stars = meta.get("stargazers_count", 0)
-        desc = (meta.get("description") or "—").replace("|", "\\|").strip()
+        raw_desc = SUMMARY_OVERRIDES.get(repo_name) or meta.get("description") or "—"
+        desc = raw_desc.replace("|", "\\|").strip()
         repo_url = f"https://github.com/{OWNER}/{repo_name}"
         lines.append(f"| [`{repo_name}`]({repo_url}) | {lang} | {stars} | {desc} |")
 
     meta_parts = [f"Synced `{datetime.now(timezone.utc).strftime('%Y-%m-%d')} UTC`"]
     if total_docs:
-        meta_parts.append(f"`{total_docs}` bilingual docs indexed on `shell-echo.github.io`")
+        meta_parts.append(
+            f"`{total_docs}` docs indexed on [`shell-echo.github.io`](https://shell-echo.github.io/) ([source](https://github.com/shell-echo/shell-echo.github.io))"
+        )
+    else:
+        meta_parts.append(
+            "Docs portal: [`shell-echo.github.io`](https://shell-echo.github.io/) ([source](https://github.com/shell-echo/shell-echo.github.io))"
+        )
     lines.append("")
     lines.append(f"<sub>{' · '.join(meta_parts)}</sub>")
     return "\n".join(lines)
@@ -126,7 +141,13 @@ def main() -> int:
         print(f"Markers {START_MARKER} / {END_MARKER} not found in {README_PATH}", file=sys.stderr)
         return 1
 
+    active_count = len(FEATURED_REPOS)
     updated = pattern.sub(block, original, count=1)
+    updated = CORE_SYSTEMS_BADGE_RE.sub(
+        rf"\g<1>{active_count}\g<2>{active_count}\g<3>",
+        updated,
+        count=1,
+    )
     if updated != original:
         README_PATH.write_text(updated, encoding="utf-8")
         print("README.md ecosystem snapshot updated.")
