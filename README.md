@@ -148,6 +148,14 @@ Here are the open-source projects I'm actively shipping right now — always lea
 
 </details>
 
+<a href="https://github.com/shell-echo?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
+    <img src="assets/activity-dark.svg" width="100%" alt="Signal Telemetry — 52-Week Commit Pulse across shell-echo public source repositories.">
+  </picture>
+</a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
@@ -158,6 +166,6 @@ Here are the open-source projects I'm actively shipping right now — always lea
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-    <img src="assets/footer-dark.svg" width="100%" alt="If these open-source systems help your work, a star goes a long way. Built in the open under MIT — explore architecture, guides, and releases at shell-echo.github.io.">
+    <img src="assets/footer-dark.svg" width="100%" alt="If these open-source systems help your engineering work, a star goes a long way. Still at 99%, shipping anyway. Built in the open under MIT — explore shell-echo.github.io.">
   </picture>
 </a>
