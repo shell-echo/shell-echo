@@ -78,18 +78,6 @@ Unified TypeScript monorepo shipping Next.js, React admin, and MV3 extensions wi
   </a>
 </p>
 
-<br/>
-
-<p>
-  <a href="https://github.com/shell-echo?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
-      <img src="assets/activity-dark.svg" width="100%" alt="Signal Telemetry — 52-Week Commit Pulse across shell-echo public source repositories.">
-    </picture>
-  </a>
-</p>
-
 <details>
 <summary><b>Engineering Principles &amp; Repository Index</b></summary>
 

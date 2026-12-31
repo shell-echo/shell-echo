@@ -12,61 +12,25 @@
       0%, 100% { transform: scaleX(1); opacity: 0.94; }
       50% { transform: scaleX(1.16); opacity: 0.62; }
     }
-    @keyframes emitterCore {
-      0% { transform: scale(0.86); opacity: 0.72; }
-      12% { transform: scale(1.42); opacity: 1; }
-      28% { transform: scale(0.94); opacity: 0.82; }
-      42% { transform: scale(1.16); opacity: 0.92; }
-      70%, 100% { transform: scale(0.86); opacity: 0.72; }
+    @keyframes waveGlide1 {
+      from { transform: translate3d(0px, 0px, 0px); }
+      to { transform: translate3d(-260px, 0px, 0px); }
     }
-    @keyframes shockwave {
-      0% { transform: scale(0.32); opacity: 0.94; }
-      38% { opacity: 0.56; }
-      82%, 100% { transform: scale(2.75); opacity: 0; }
+    @keyframes waveGlide2 {
+      from { transform: translate3d(0px, 0px, 0px); }
+      to { transform: translate3d(-195px, 0px, 0px); }
     }
-    @keyframes echoSurge {
-      0% { transform: scaleY(0.12); opacity: 0.36; }
-      13% { transform: scaleY(1.00); opacity: 1; }
-      26% { transform: scaleY(0.28); opacity: 0.56; }
-      39% { transform: scaleY(0.62); opacity: 0.84; }
-      54% { transform: scaleY(0.16); opacity: 0.44; }
-      68%, 100% { transform: scaleY(0.12); opacity: 0.36; }
-    }
-    @keyframes echoHalo {
-      0%, 4% { transform: scaleY(0.14); opacity: 0; }
-      13% { transform: scaleY(1.04); opacity: 0.24; }
-      26% { transform: scaleY(0.30); opacity: 0.04; }
-      39% { transform: scaleY(0.64); opacity: 0.12; }
-      56%, 100% { transform: scaleY(0.14); opacity: 0; }
-    }
-    @keyframes echoCrest {
-      0%, 5% { transform: scaleY(0.12); opacity: 0; }
-      13% { transform: scaleY(1.00); opacity: 0.72; }
-      24% { transform: scaleY(0.26); opacity: 0; }
-      39% { transform: scaleY(0.60); opacity: 0.28; }
-      52%, 100% { transform: scaleY(0.12); opacity: 0; }
-    }
-    @keyframes liveDot {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.35; }
+    @keyframes waveGlide3 {
+      from { transform: translate3d(-320px, 0px, 0px); }
+      to { transform: translate3d(0px, 0px, 0px); }
     }
     .beam-top { animation: beamTop 7.2s cubic-bezier(.4, 0, .2, 1) infinite; }
     .accent-line { transform-box: fill-box; transform-origin: left center; animation: accentBreath 5.2s ease-in-out infinite; }
-    .emitter-core { transform-box: fill-box; transform-origin: center; animation: emitterCore 2.6s cubic-bezier(.25, .1, .25, 1) infinite -0.18s; }
-    .shock-1 { transform-box: fill-box; transform-origin: center; animation: shockwave 2.6s cubic-bezier(.16, .64, .32, 1) infinite -0.18s; }
-    .shock-2 { transform-box: fill-box; transform-origin: center; animation: shockwave 2.6s cubic-bezier(.16, .64, .32, 1) infinite -0.52s; }
-    .shock-3 { transform-box: fill-box; transform-origin: center; animation: shockwave 2.6s cubic-bezier(.16, .64, .32, 1) infinite -0.86s; }
-    .echo-bar { transform-box: fill-box; transform-origin: center; animation: echoSurge 2.6s cubic-bezier(.32, 0, .24, 1) infinite; }
-    .echo-halo { transform-box: fill-box; transform-origin: center; animation: echoHalo 2.6s cubic-bezier(.32, 0, .24, 1) infinite; }
-    .echo-crest { transform-box: fill-box; transform-origin: center; animation: echoCrest 2.6s cubic-bezier(.32, 0, .24, 1) infinite; }
-    .live-dot { animation: liveDot 2.6s ease-in-out infinite; }
+    .wave-1 { animation: waveGlide1 3.2s linear infinite; }
+    .wave-2 { animation: waveGlide2 4.6s linear infinite; }
+    .wave-3 { animation: waveGlide3 6.4s linear infinite; }
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; }
-      .echo-halo { opacity: 0.10; }
-      .echo-crest { opacity: 0.24; }
-      .shock-1 { opacity: 0.45; }
-      .shock-2 { opacity: 0.24; }
-      .shock-3 { opacity: 0.12; }
     }
   </style>
   <defs>
@@ -94,23 +58,6 @@
       <stop offset="86%" stop-color="#10b981"/>
       <stop offset="100%" stop-color="#10b981"/>
     </linearGradient>
-    <linearGradient id="echoBarGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#047857"/>
-      <stop offset="18%" stop-color="#059669"/>
-      <stop offset="50%" stop-color="#10b981"/>
-      <stop offset="82%" stop-color="#059669"/>
-      <stop offset="100%" stop-color="#047857"/>
-    </linearGradient>
-    <linearGradient id="echoHaloGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#a7f3d0" stop-opacity="0.85"/>
-      <stop offset="50%" stop-color="#10b981" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#a7f3d0" stop-opacity="0.85"/>
-    </linearGradient>
-    <linearGradient id="echoAxisGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.62"/>
-      <stop offset="60%" stop-color="rgba(5,150,105,0.32)" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#a1a1aa" stop-opacity="0.24"/>
-    </linearGradient>
     <linearGradient id="emblemRim" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#10b981" stop-opacity="0.42"/>
       <stop offset="48%" stop-color="#d4d4d8" stop-opacity="0.38"/>
@@ -128,11 +75,30 @@
       <stop offset="55%" stop-color="#047857" stop-opacity="0.04"/>
       <stop offset="100%" stop-color="#047857" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="scopeGlow" cx="28%" cy="50%" r="65%">
-      <stop offset="0%" stop-color="#059669" stop-opacity="0.10"/>
-      <stop offset="55%" stop-color="#047857" stop-opacity="0.03"/>
+    <linearGradient id="waveFadeGrad" gradientUnits="userSpaceOnUse" x1="822" y1="0" x2="1285" y2="0">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="16%" stop-color="#ffffff"/>
+      <stop offset="84%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <mask id="waveFadeMask" maskUnits="userSpaceOnUse" x="822" y="20" width="463" height="200">
+      <rect x="822" y="20" width="463" height="200" fill="url(#waveFadeGrad)"/>
+    </mask>
+    <linearGradient id="waveAreaGrad" gradientUnits="userSpaceOnUse" x1="0" y1="72" x2="0" y2="200">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.11"/>
+      <stop offset="52%" stop-color="#059669" stop-opacity="0.035"/>
       <stop offset="100%" stop-color="#047857" stop-opacity="0"/>
-    </radialGradient>
+    </linearGradient>
+    <filter id="waveGlow" x="-4%" y="-35%" width="108%" height="170%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2.5" result="blur"/>
+      <feComponentTransfer in="blur" result="softBlur">
+        <feFuncA type="linear" slope="0.26"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="softBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(9,9,11,0.032)" stroke-width="1"/>
     </pattern>
@@ -146,9 +112,6 @@
     </mask>
     <clipPath id="cardClip">
       <rect x="1" y="1" width="1298" height="238" rx="20"/>
-    </clipPath>
-    <clipPath id="scopeClip">
-      <rect x="866" y="34" width="394" height="172" rx="14"/>
     </clipPath>
     <filter id="logoShadow" x="-20%" y="-20%" width="140%" height="140%">
       <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.16"/>
@@ -176,6 +139,28 @@
       <path d="M 1286 214 L 1286 226 L 1274 226"/>
     </g>
 
+    <!-- 03 · RIGHT: BORDERLESS TRIPLE-HARMONIC MATHEMATICAL ECHO WAVES -->
+    <g aria-hidden="true" mask="url(#waveFadeMask)">
+      <!-- Subtle hairline zero-axis thread -->
+      <line x1="822" y1="120" x2="1285" y2="120" stroke="#059669" stroke-width="0.75" opacity="0.16"/>
+
+      <!-- Tertiary faint reflected echo wave (lambda=320px, A=22px, 6.4s reverse glide) -->
+      <g class="wave-3">
+        <path d="M 775 120 C 801.09 108.73 826.05 98 855 98 C 883.95 98 908.91 108.73 935 120 C 961.09 131.27 986.05 142 1015 142 C 1043.95 142 1068.91 131.27 1095 120 C 1121.09 108.73 1146.05 98 1175 98 C 1203.95 98 1228.91 108.73 1255 120 C 1281.09 131.27 1306.05 142 1335 142 C 1363.95 142 1388.91 131.27 1415 120 C 1441.09 108.73 1466.05 98 1495 98 C 1523.95 98 1548.91 108.73 1575 120 C 1601.09 131.27 1626.05 142 1655 142 C 1683.95 142 1708.91 131.27 1735 120 C 1761.09 108.73 1786.05 98 1815 98 C 1843.95 98 1868.91 108.73 1895 120 C 1921.09 131.27 1946.05 142 1975 142 C 2003.95 142 2028.91 131.27 2055 120" fill="none" stroke="#047857" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+      </g>
+
+      <!-- Secondary harmonic echo wave (lambda=195px, A=34px, 4.6s glide) -->
+      <g class="wave-2">
+        <path d="M 745 120 C 760.9 102.58 776.11 86 793.75 86 C 811.39 86 826.6 102.58 842.5 120 C 858.4 137.42 873.61 154 891.25 154 C 908.89 154 924.1 137.42 940 120 C 955.9 102.58 971.11 86 988.75 86 C 1006.39 86 1021.6 102.58 1037.5 120 C 1053.4 137.42 1068.61 154 1086.25 154 C 1103.89 154 1119.1 137.42 1135 120 C 1150.9 102.58 1166.11 86 1183.75 86 C 1201.39 86 1216.6 102.58 1232.5 120 C 1248.4 137.42 1263.61 154 1281.25 154 C 1298.89 154 1314.1 137.42 1330 120 C 1345.9 102.58 1361.11 86 1378.75 86 C 1396.39 86 1411.6 102.58 1427.5 120 C 1443.4 137.42 1458.61 154 1476.25 154 C 1493.89 154 1509.1 137.42 1525 120 C 1540.9 102.58 1556.11 86 1573.75 86 C 1591.39 86 1606.6 102.58 1622.5 120 C 1638.4 137.42 1653.61 154 1671.25 154 C 1688.89 154 1704.1 137.42 1720 120" fill="none" stroke="#10b981" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+      </g>
+
+      <!-- Primary echo wave (lambda=260px, A=48px / 96px peak-to-peak, 3.2s glide + whisper area fill + crisp glow) -->
+      <g class="wave-1">
+        <path d="M 790 204 L 790 120 C 811.2 95.41 831.48 72 855 72 C 878.52 72 898.8 95.41 920 120 C 941.2 144.59 961.48 168 985 168 C 1008.52 168 1028.8 144.59 1050 120 C 1071.2 95.41 1091.48 72 1115 72 C 1138.52 72 1158.8 95.41 1180 120 C 1201.2 144.59 1221.48 168 1245 168 C 1268.52 168 1288.8 144.59 1310 120 C 1331.2 95.41 1351.48 72 1375 72 C 1398.52 72 1418.8 95.41 1440 120 C 1461.2 144.59 1481.48 168 1505 168 C 1528.52 168 1548.8 144.59 1570 120 C 1591.2 95.41 1611.48 72 1635 72 C 1658.52 72 1678.8 95.41 1700 120 C 1721.2 144.59 1741.48 168 1765 168 C 1788.52 168 1808.8 144.59 1830 120 L 1830 204 Z" fill="url(#waveAreaGrad)"/>
+        <path d="M 790 120 C 811.2 95.41 831.48 72 855 72 C 878.52 72 898.8 95.41 920 120 C 941.2 144.59 961.48 168 985 168 C 1008.52 168 1028.8 144.59 1050 120 C 1071.2 95.41 1091.48 72 1115 72 C 1138.52 72 1158.8 95.41 1180 120 C 1201.2 144.59 1221.48 168 1245 168 C 1268.52 168 1288.8 144.59 1310 120 C 1331.2 95.41 1351.48 72 1375 72 C 1398.52 72 1418.8 95.41 1440 120 C 1461.2 144.59 1481.48 168 1505 168 C 1528.52 168 1548.8 144.59 1570 120 C 1591.2 95.41 1611.48 72 1635 72 C 1658.52 72 1678.8 95.41 1700 120 C 1721.2 144.59 1741.48 168 1765 168 C 1788.52 168 1808.8 144.59 1830 120" fill="none" stroke="#059669" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" filter="url(#waveGlow)"/>
+      </g>
+    </g>
+
     <!-- 01 · LEFT: SCULPTURAL EMBLEM + WORDMARK -->
     <rect x="45" y="51" width="138" height="138" rx="32" fill="none" stroke="url(#emblemRim)" stroke-width="1.3"/>
     <g filter="url(#logoShadow)">
@@ -190,156 +175,6 @@
     <text x="456" y="110" fill="#09090b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.95">Quiet shell. Loud echo.</text>
     <rect class="accent-line" x="456" y="125" width="142" height="2.4" rx="1.2" fill="url(#laserBar)"/>
     <text x="456" y="156" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400">Minimal, verifiable software — built to hold up.</text>
-
-    <!-- 03 · RIGHT: HIGH-AMPLITUDE EMERALD ACOUSTIC ECHO OSCILLOSCOPE -->
-    <g aria-hidden="true">
-      <g clip-path="url(#scopeClip)">
-        <rect x="866" y="34" width="394" height="172" rx="14" fill="#f2f7f5"/>
-        <rect x="866" y="34" width="394" height="172" rx="14" fill="url(#scopeGlow)"/>
-
-        <!-- Precision oscilloscope graticule lines -->
-        <line x1="880" y1="65" x2="1246" y2="65" stroke="rgba(5,150,105,0.08)" stroke-width="1" stroke-dasharray="3 5"/>
-        <line x1="880" y1="92.5" x2="1246" y2="92.5" stroke="rgba(5,150,105,0.08)" stroke-width="1"/>
-        <line x1="880" y1="147.5" x2="1246" y2="147.5" stroke="rgba(5,150,105,0.08)" stroke-width="1"/>
-        <line x1="880" y1="175" x2="1246" y2="175" stroke="rgba(5,150,105,0.08)" stroke-width="1" stroke-dasharray="3 5"/>
-
-        <!-- Center zero-crossing reference axis -->
-        <line x1="918" y1="120" x2="1248" y2="120" stroke="url(#echoAxisGrad)" stroke-width="1.2"/>
-        <line x1="964" y1="116" x2="964" y2="124" stroke="rgba(5,150,105,0.40)" stroke-width="1" opacity="0.58"/>
-        <line x1="1033" y1="116" x2="1033" y2="124" stroke="rgba(5,150,105,0.40)" stroke-width="1" opacity="0.58"/>
-        <line x1="1102" y1="116" x2="1102" y2="124" stroke="rgba(5,150,105,0.40)" stroke-width="1" opacity="0.58"/>
-        <line x1="1171" y1="116" x2="1171" y2="124" stroke="rgba(5,150,105,0.40)" stroke-width="1" opacity="0.58"/>
-        <line x1="1240" y1="116" x2="1240" y2="124" stroke="rgba(5,150,105,0.40)" stroke-width="1" opacity="0.58"/>
-
-        <!-- Origin pulse emitter with 3 concentric expanding echo shockwave rings -->
-        <g transform="translate(918 120)">
-          <circle class="shock-1" cx="0" cy="0" r="16" fill="none" stroke="#10b981" stroke-width="2.0"/>
-          <circle class="shock-2" cx="0" cy="0" r="16" fill="none" stroke="#059669" stroke-width="1.4"/>
-          <circle class="shock-3" cx="0" cy="0" r="16" fill="none" stroke="#047857" stroke-width="1.0"/>
-          <circle class="emitter-core" cx="0" cy="0" r="6.2" fill="#10b981" opacity="0.28"/>
-          <circle class="emitter-core" cx="0" cy="0" r="4.2" fill="#059669"/>
-          <circle cx="0" cy="0" r="1.35" fill="#ecfdf5"/>
-        </g>
-
-        <!-- 21 bold high-amplitude traveling echo waveform bars (max 110px peak-to-peak!) -->
-      <g transform="translate(964 120)">
-        <rect class="echo-halo" style="animation-delay:-0.44s" x="-5.8" y="-42" width="11.6" height="84" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-0.44s" x="-3.5" y="-42" width="7.0" height="84" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-0.44s" x="-1.6" y="-36.1" width="3.2" height="72.2" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(977.8 120)">
-        <rect class="echo-halo" style="animation-delay:-0.35s" x="-5.8" y="-52" width="11.6" height="104" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-0.35s" x="-3.5" y="-52" width="7.0" height="104" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-0.35s" x="-1.6" y="-44.7" width="3.2" height="89.4" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(991.6 120)">
-        <rect class="echo-halo" style="animation-delay:-0.26s" x="-5.8" y="-55" width="11.6" height="110" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-0.26s" x="-3.5" y="-55" width="7.0" height="110" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-0.26s" x="-1.6" y="-47.3" width="3.2" height="94.6" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(1005.4 120)">
-        <rect class="echo-halo" style="animation-delay:-0.17s" x="-5.8" y="-51" width="11.6" height="102" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-0.17s" x="-3.5" y="-51" width="7.0" height="102" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-0.17s" x="-1.6" y="-43.9" width="3.2" height="87.7" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(1019.2 120)">
-        <rect class="echo-halo" style="animation-delay:-0.08s" x="-5.8" y="-43" width="11.6" height="86" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-0.08s" x="-3.5" y="-43" width="7.0" height="86" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-0.08s" x="-1.6" y="-37" width="3.2" height="74" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(1033 120)">
-        <rect class="echo-halo" style="animation-delay:-2.59s" x="-5.8" y="-34" width="11.6" height="68" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-2.59s" x="-3.5" y="-34" width="7.0" height="68" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-2.59s" x="-1.6" y="-29.3" width="3.2" height="58.5" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(1046.8 120)">
-        <rect class="echo-halo" style="animation-delay:-2.5s" x="-5.8" y="-42" width="11.6" height="84" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-2.5s" x="-3.5" y="-42" width="7.0" height="84" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-2.5s" x="-1.6" y="-36.1" width="3.2" height="72.2" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(1060.6 120)">
-        <rect class="echo-halo" style="animation-delay:-2.41s" x="-5.8" y="-47" width="11.6" height="94" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-2.41s" x="-3.5" y="-47" width="7.0" height="94" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-2.41s" x="-1.6" y="-40.4" width="3.2" height="80.8" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(1074.4 120)">
-        <rect class="echo-halo" style="animation-delay:-2.32s" x="-5.8" y="-43" width="11.6" height="86" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-2.32s" x="-3.5" y="-43" width="7.0" height="86" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-2.32s" x="-1.6" y="-37" width="3.2" height="74" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(1088.2 120)">
-        <rect class="echo-halo" style="animation-delay:-2.23s" x="-5.8" y="-36" width="11.6" height="72" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-2.23s" x="-3.5" y="-36" width="7.0" height="72" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-2.23s" x="-1.6" y="-30.9" width="3.2" height="61.9" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(1102 120)">
-        <rect class="echo-halo" style="animation-delay:-2.14s" x="-5.8" y="-29" width="11.6" height="58" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-2.14s" x="-3.5" y="-29" width="7.0" height="58" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-2.14s" x="-1.6" y="-24.9" width="3.2" height="49.9" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(1115.8 120)">
-        <rect class="echo-halo" style="animation-delay:-2.05s" x="-5.8" y="-35" width="11.6" height="70" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-2.05s" x="-3.5" y="-35" width="7.0" height="70" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-2.05s" x="-1.6" y="-30.1" width="3.2" height="60.2" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(1129.6 120)">
-        <rect class="echo-halo" style="animation-delay:-1.96s" x="-5.8" y="-39" width="11.6" height="78" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-1.96s" x="-3.5" y="-39" width="7.0" height="78" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-1.96s" x="-1.6" y="-33.5" width="3.2" height="67.1" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(1143.4 120)">
-        <rect class="echo-halo" style="animation-delay:-1.87s" x="-5.8" y="-35" width="11.6" height="70" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-1.87s" x="-3.5" y="-35" width="7.0" height="70" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-1.87s" x="-1.6" y="-30.1" width="3.2" height="60.2" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(1157.2 120)">
-        <rect class="echo-halo" style="animation-delay:-1.78s" x="-5.8" y="-30" width="11.6" height="60" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-1.78s" x="-3.5" y="-30" width="7.0" height="60" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-1.78s" x="-1.6" y="-25.8" width="3.2" height="51.6" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(1171 120)">
-        <rect class="echo-halo" style="animation-delay:-1.69s" x="-5.8" y="-25" width="11.6" height="50" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-1.69s" x="-3.5" y="-25" width="7.0" height="50" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-1.69s" x="-1.6" y="-21.5" width="3.2" height="43" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(1184.8 120)">
-        <rect class="echo-halo" style="animation-delay:-1.6s" x="-5.8" y="-29" width="11.6" height="58" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-1.6s" x="-3.5" y="-29" width="7.0" height="58" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-1.6s" x="-1.6" y="-24.9" width="3.2" height="49.9" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(1198.6 120)">
-        <rect class="echo-halo" style="animation-delay:-1.51s" x="-5.8" y="-31" width="11.6" height="62" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-1.51s" x="-3.5" y="-31" width="7.0" height="62" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-1.51s" x="-1.6" y="-26.6" width="3.2" height="53.3" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(1212.4 120)">
-        <rect class="echo-halo" style="animation-delay:-1.42s" x="-5.8" y="-26" width="11.6" height="52" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-1.42s" x="-3.5" y="-26" width="7.0" height="52" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-1.42s" x="-1.6" y="-22.4" width="3.2" height="44.7" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(1226.2 120)">
-        <rect class="echo-halo" style="animation-delay:-1.33s" x="-5.8" y="-21" width="11.6" height="42" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-1.33s" x="-3.5" y="-21" width="7.0" height="42" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-1.33s" x="-1.6" y="-18.1" width="3.2" height="36.1" rx="1.6" fill="#ecfdf5"/>
-      </g>
-      <g transform="translate(1240 120)">
-        <rect class="echo-halo" style="animation-delay:-1.24s" x="-5.8" y="-17" width="11.6" height="34" rx="5.8" fill="url(#echoHaloGrad)"/>
-        <rect class="echo-bar" style="animation-delay:-1.24s" x="-3.5" y="-17" width="7.0" height="34" rx="3.5" fill="url(#echoBarGrad)"/>
-        <rect class="echo-crest" style="animation-delay:-1.24s" x="-1.6" y="-14.6" width="3.2" height="29.2" rx="1.6" fill="#ecfdf5"/>
-      </g>
-
-        <!-- Subtle hardware reticle corners & minimal scope mark in open top-right negative space -->
-        <g fill="none" stroke="rgba(5,150,105,0.40)" stroke-width="1" opacity="0.52">
-          <path d="M 874 48 L 874 42 L 880 42"/>
-          <path d="M 1252 48 L 1252 42 L 1246 42"/>
-          <path d="M 874 192 L 874 198 L 880 198"/>
-          <path d="M 1252 192 L 1252 198 L 1246 198"/>
-        </g>
-        <circle class="live-dot" cx="1142" cy="49.5" r="2.4" fill="#10b981"/>
-        <text x="1244" y="53" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" letter-spacing="1.6">SIGNAL <tspan fill="#10b981">·</tspan> ECHO</text>
-      </g>
-      <rect x="866" y="34" width="394" height="172" rx="14" fill="none" stroke="rgba(5,150,105,0.24)" stroke-width="1.1"/>
-    </g>
   </g>
 
   <!-- Crisp outer machined chamfer border -->
