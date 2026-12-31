@@ -2,15 +2,17 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-    <img src="assets/header-dark.svg" width="100%" alt="shell-echo · Composable Open-Source Infrastructure for AI Agents. Self-hosted systems for agent governance, zero-trust sandboxes &amp; browser clients.">
+    <img src="assets/header-dark.svg" width="100%" alt="shell-echo · Building Open-Source Systems, Infrastructure &amp; Tools. Exploring agent infrastructure, zero-trust sandboxes, 3D Gaussian Splatting, graphics &amp; developer tooling.">
   </picture>
 </a>
 
-<b>Systems engineer building self-hosted AI agent governance, zero-trust Linux sandboxes, and authorized browser-client foundations — contract-first, fail-closed, and MIT licensed.</b>
+<b>Systems engineer &amp; independent builder exploring open-source infrastructure, AI systems, 3D graphics (including Gaussian Splatting), and developer tooling — contract-first, minimal-dependency, and MIT licensed.</b>
+
+<p>Currently showcasing three composable AI agent infrastructure systems below, with more projects across graphics, 3D, and systems on the way.</p>
 
 <p>
   <a href="https://shell-echo.github.io/"><img src="https://img.shields.io/badge/Docs_Portal-shell--echo.github.io-0284c7?style=for-the-badge&amp;labelColor=18181b" alt="Docs Portal"></a>
-  <a href="#01--veronica"><img src="https://img.shields.io/badge/Core_Systems-3_Active-27272a?style=for-the-badge&amp;labelColor=18181b" alt="3 Active Systems"></a>
+  <a href="#01--veronica"><img src="https://img.shields.io/badge/Featured-3_Active-27272a?style=for-the-badge&amp;labelColor=18181b" alt="3 Featured Systems"></a>
   <a href="https://github.com/shell-echo?tab=repositories"><img src="https://img.shields.io/github/stars/shell-echo?style=for-the-badge&amp;logo=github&amp;logoColor=e4e4e7&amp;label=Stars&amp;labelColor=18181b&amp;color=27272a" alt="Total Stars"></a>
   <a href="https://github.com/shell-echo?tab=followers"><img src="https://img.shields.io/github/followers/shell-echo?style=for-the-badge&amp;logo=github&amp;logoColor=e4e4e7&amp;label=Followers&amp;labelColor=18181b&amp;color=27272a" alt="Followers"></a>
 </p>
@@ -25,7 +27,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-    <img src="assets/stack-dark.svg" width="100%" alt="shell-echo Composable Infrastructure Stack: Browser Client (Client Surface) <-> Veronica (Governance Plane) <-> Sandbox (Execution Plane), backed by Unified Docs Portal and Extensible Ecosystem Bus.">
+    <img src="assets/stack-dark.svg" width="100%" alt="shell-echo Current Track: AI Agent Stack — Browser Client (Client Surface) <-> Veronica (Governance Plane) <-> Sandbox (Execution Plane), backed by Unified Docs Portal and Open Horizons for 3D Gaussian Splatting, graphics, systems &amp; tooling.">
   </picture>
 </a>
 
@@ -108,9 +110,16 @@
 </picture>
 
 <details>
-<summary><b>Engineering Principles, Stack &amp; Ecosystem Index</b></summary>
+<summary><b>Engineering Principles, Focus Areas &amp; Ecosystem Index</b></summary>
 
 <br>
+
+#### Focus Areas
+
+- **Systems &amp; Infrastructure** — Contract-first architectures, self-hosted control planes, Linux container runtimes, and minimal-dependency backends.
+- **AI Agent Runtimes &amp; Sandboxes** — Multi-tenant governance gateways, atomic budget controls, zero-trust execution environments, and permissioned browser clients.
+- **3D Graphics &amp; Gaussian Splatting** — Real-time rendering, 3D Gaussian Splatting (3DGS) pipelines, spatial representations, and interactive visual tooling.
+- **Developer Tooling** — Reproducible builds, monorepo workflows, cross-language SDKs, offline verifiers, and automated documentation pipelines.
 
 #### Engineering Principles
 
@@ -130,13 +139,13 @@
 | **Web & Documentation** | `Next.js` · `React` · `Vite` · `VitePress` · `shadcn/ui` · `Tailwind CSS` · `Chrome/Edge MV3` |
 
 <!-- ECOSYSTEM_STATS:START -->
-#### Core Ecosystem Snapshot
+#### Featured Track Snapshot
 
 | System | Layer | Language | License | Stars | Updated | Docs |
 | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
 | [`veronica`](https://github.com/shell-echo/veronica) | Governance Plane | Python | MIT | 0 | 2026-12-31 | [Docs](https://shell-echo.github.io/veronica/) |
-| [`sandbox`](https://github.com/shell-echo/sandbox) | Execution Plane | Go | MIT | 2 | 2026-12-29 | [Docs](https://shell-echo.github.io/sandbox/) |
-| [`browser-client-monorepo`](https://github.com/shell-echo/browser-client-monorepo) | Client Surface | TypeScript | MIT | 2 | 2026-12-29 | [Docs](https://shell-echo.github.io/browser-client/) |
+| [`sandbox`](https://github.com/shell-echo/sandbox) | Execution Plane | Go | MIT | 2 | 2026-12-31 | [Docs](https://shell-echo.github.io/sandbox/) |
+| [`browser-client-monorepo`](https://github.com/shell-echo/browser-client-monorepo) | Client Surface | TypeScript | MIT | 2 | 2026-12-31 | [Docs](https://shell-echo.github.io/browser-client/) |
 
 #### Additional Public Repositories
 

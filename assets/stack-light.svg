@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 336" width="1300" height="336" role="img" aria-labelledby="title desc">
-  <title id="title">shell-echo Composable Infrastructure Stack</title>
-  <desc id="desc">Three decoupled layers: Browser Client (Client Surface), Veronica (Governance Plane), and Sandbox (Execution Plane), connected over unified contract buses and backed by the Unified Docs Portal and extensible future module slot.</desc>
+  <title id="title">shell-echo · Current Track: AI Agent Stack</title>
+  <desc id="desc">Current flagship AI agent stack — three decoupled layers: Browser Client (Client Surface), Veronica (Governance Plane), and Sandbox (Execution Plane), connected over unified contract buses and backed by the Unified Docs Portal and an open horizons slot for 3D Gaussian Splatting, graphics, systems, and tooling.</desc>
   <style>
     @keyframes packetFwd {
       0% { transform: translateX(0); opacity: 0; }
@@ -53,9 +53,8 @@
     <rect x="1" y="1" width="1298" height="48" fill="#ffffff"/>
     <line x1="0" y1="49" x2="1300" y2="49" stroke="#d4d4d8" stroke-width="1"/>
     <circle class="led" cx="30" cy="25" r="3.5" fill="#0284c7"/>
-    <text x="44" y="29" fill="#09090b" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">COMPOSABLE STACK</text>
-    <text x="218" y="29" fill="#71717a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" letter-spacing="1.0">·  THREE-LAYER ARCHITECTURE · DEPLOY INDEPENDENTLY OR AS ONE STACK</text>
-    <text x="1268" y="29" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8" font-weight="500" letter-spacing="1.2">CONTRACT-LOCKED BOUNDARIES  ·  SELF-HOSTED</text>
+    <text x="44" y="29" fill="#09090b" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.2" font-weight="700" letter-spacing="1.3">CURRENT TRACK: AI AGENT STACK<tspan fill="#71717a" font-size="10.2" font-weight="500" letter-spacing="0.8">  ·  THREE-LAYER ARCHITECTURE · DEPLOY INDEPENDENTLY OR AS ONE STACK</tspan></text>
+    <text x="1268" y="29" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" letter-spacing="1.1">CONTRACT-LOCKED BOUNDARIES  ·  SELF-HOSTED</text>
 
     <!-- BAY 1: CLIENT SURFACE (x=32..402, w=370, y=72..230, h=158) -->
     <g>
@@ -161,10 +160,10 @@
       <rect x="853" y="254" width="415" height="60" rx="12" fill="none" stroke="#a1a1aa" stroke-width="1.2" stroke-dasharray="5 4"/>
       <rect x="871" y="270" width="28" height="28" rx="7" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="1"/>
       <text x="885" y="289" text-anchor="middle" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700">+</text>
-      <text x="913" y="281" fill="#09090b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600">Extensible Ecosystem Bus</text>
-      <text x="913" y="299" fill="#71717a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">Open slot for upcoming modules</text>
-      <rect x="1158" y="272" width="94" height="24" rx="6" fill="rgba(2,132,199,0.10)" stroke="rgba(2,132,199,0.30)" stroke-width="0.9"/>
-      <text x="1205" y="288" text-anchor="middle" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700">OPEN SLOT</text>
+      <text x="913" y="279" fill="#09090b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="600">Open Horizons &amp; Future Tracks</text>
+      <rect x="1168" y="264" width="84" height="20" rx="5" fill="rgba(2,132,199,0.10)" stroke="rgba(2,132,199,0.30)" stroke-width="0.9"/>
+      <text x="1210" y="277.5" text-anchor="middle" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="700" letter-spacing="0.4">OPEN SLOT</text>
+      <text x="913" y="300" fill="#71717a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="400">3D Gaussian Splatting, graphics, systems &amp; tooling</text>
     </g>
   </g>
 

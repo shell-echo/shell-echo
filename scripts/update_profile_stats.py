@@ -43,8 +43,8 @@ SUMMARY_OVERRIDES = {
     "aliyun-number-auth": "Flutter plugin for Alibaba Cloud Number Auth SDK",
 }
 
-CORE_SYSTEMS_BADGE_RE = re.compile(
-    r"(https://img\.shields\.io/badge/Core_Systems-)\d+(_Active-[^\"']+\" alt=\")\d+( Active Systems\")"
+FEATURED_BADGE_RE = re.compile(
+    r"(https://img\.shields\.io/badge/Featured-)\d+(_Active-[^\"']+\" alt=\")\d+( Featured Systems\")"
 )
 
 
@@ -68,7 +68,7 @@ def format_date(iso_ts: str | None) -> str:
 
 def build_table(repos_by_name: dict[str, dict], total_docs: int | None) -> str:
     lines: list[str] = []
-    lines.append("#### Core Ecosystem Snapshot")
+    lines.append("#### Featured Track Snapshot")
     lines.append("")
     lines.append("| System | Layer | Language | License | Stars | Updated | Docs |")
     lines.append("| :--- | :--- | :--- | :--- | :---: | :---: | :--- |")
@@ -143,7 +143,7 @@ def main() -> int:
 
     active_count = len(FEATURED_REPOS)
     updated = pattern.sub(block, original, count=1)
-    updated = CORE_SYSTEMS_BADGE_RE.sub(
+    updated = FEATURED_BADGE_RE.sub(
         rf"\g<1>{active_count}\g<2>{active_count}\g<3>",
         updated,
         count=1,

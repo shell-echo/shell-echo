@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 248" width="1300" height="248" role="img" aria-labelledby="title desc">
-  <title id="title">shell-echo · Composable Open-Source Infrastructure for AI Agents</title>
-  <desc id="desc">shell-echo ecosystem header showcasing Veronica, Sandbox, and Browser Client.</desc>
+  <title id="title">shell-echo · Building Open-Source Systems, Infrastructure &amp; Tools</title>
+  <desc id="desc">shell-echo profile header covering systems, infrastructure, AI, 3D graphics, and developer tooling, highlighting Veronica, Sandbox, and Browser Client.</desc>
   <style>
     @keyframes beam {
       0% { transform: translateX(-380px); opacity: 0; }
@@ -106,13 +106,13 @@
     <line x1="426" y1="34" x2="426" y2="214" stroke="url(#vDiv)" stroke-width="1.2"/>
 
     <!-- RIGHT EDITORIAL & INDEX BLOCK -->
-    <text x="466" y="57" fill="#71717a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="2.1">ECOSYSTEM  <tspan fill="#0284c7">/</tspan>  AI AGENT &amp; BROWSER INFRASTRUCTURE</text>
+    <text x="466" y="57" fill="#71717a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.8">SYSTEMS <tspan fill="#0284c7">·</tspan> INFRASTRUCTURE <tspan fill="#0284c7">·</tspan> AI <tspan fill="#0284c7">·</tspan> 3D &amp; GRAPHICS</text>
     <text x="1256" y="57" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" letter-spacing="1.2">PYTHON · GO · TS</text>
 
     <!-- Main Mission -->
-    <text x="466" y="103" fill="#09090b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="27.5" font-weight="700" letter-spacing="-0.55">Composable Open-Source Infrastructure for AI Agents.</text>
+    <text x="466" y="103" fill="#09090b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="27.5" font-weight="700" letter-spacing="-0.55">Building Open-Source Systems, Infrastructure &amp; Tools.</text>
     <rect class="accent-line" x="466" y="115" width="142" height="2.2" rx="1.1" fill="#0284c7"/>
-    <text x="466" y="144" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="400">Self-hosted systems for agent governance, zero-trust sandboxes &amp; browser clients.</text>
+    <text x="466" y="144" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400">Exploring agent infrastructure, zero-trust sandboxes, 3D Gaussian Splatting, graphics &amp; developer tooling.</text>
 
     <!-- MODULE INDEX STRIP (4 rebalanced machined slots, x=466..1256, total 790px) -->
     <!-- Slot 01: x=466 w=182 -->
