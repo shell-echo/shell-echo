@@ -4,10 +4,11 @@
 Uses only the Python standard library so GitHub Actions runs with zero external
 dependencies and zero reliance on rate-limited third-party card services.
 
-Keeps high-signal engineering badges visible while aggregate GitHub stars are
-below STAR_BADGE_THRESHOLD (100), automatically promotes a live total-stars
-badge once the ecosystem crosses that threshold, and renders dual-theme
-52-week emerald signal telemetry SVGs (assets/activity-{dark,light}.svg).
+Keeps the top navigation strip clean and minimal while aggregate GitHub stars
+are below STAR_BADGE_THRESHOLD (100), automatically surfaces a live total-stars
+link once the ecosystem crosses that threshold, updates featured Docs release
+pills, and renders dual-theme 52-week emerald signal telemetry SVGs
+(assets/activity-{dark,light}.svg).
 """
 
 from __future__ import annotations
@@ -30,8 +31,8 @@ ASSETS_DIR = REPO_ROOT / "assets"
 ACTIVITY_DARK_PATH = ASSETS_DIR / "activity-dark.svg"
 ACTIVITY_LIGHT_PATH = ASSETS_DIR / "activity-light.svg"
 
-TOP_BADGES_START = "<!-- TOP_BADGES:START -->"
-TOP_BADGES_END = "<!-- TOP_BADGES:END -->"
+TOP_NAV_START = "<!-- TOP_NAV:START -->"
+TOP_NAV_END = "<!-- TOP_NAV:END -->"
 STATS_START = "<!-- ECOSYSTEM_STATS:START -->"
 STATS_END = "<!-- ECOSYSTEM_STATS:END -->"
 
@@ -483,41 +484,35 @@ def format_date(iso_ts: str | None) -> str:
     return iso_ts[:10]
 
 
-def build_top_badges(active_count: int, total_stars: int) -> str:
-    badges = [
-        '  <a href="https://shell-echo.github.io/"><img src="https://img.shields.io/badge/Docs_Portal-shell--echo.github.io-059669?style=for-the-badge&amp;labelColor=18181b" height="26" alt="Docs Portal — shell-echo.github.io"></a>',
-        f'  <a href="#01--veronica"><img src="https://img.shields.io/badge/Featured-{active_count}_Projects-27272a?style=for-the-badge&amp;labelColor=18181b" height="26" alt="Featured — {active_count} Projects"></a>',
+def build_top_nav(total_stars: int) -> str:
+    items = [
+        "[Docs ↗](https://shell-echo.github.io/)",
+        "[Veronica](https://github.com/shell-echo/veronica)",
+        "[Sandbox](https://github.com/shell-echo/sandbox)",
+        "[Browser Client](https://github.com/shell-echo/browser-client-monorepo)",
     ]
     if total_stars >= STAR_BADGE_THRESHOLD:
-        badges.append(
-            f'  <a href="https://github.com/{OWNER}?tab=repositories"><img src="https://img.shields.io/github/stars/{OWNER}?style=for-the-badge&amp;logo=github&amp;logoColor=e4e4e7&amp;label=Stars&amp;labelColor=18181b&amp;color=27272a" height="26" alt="GitHub Stars"></a>'
+        items.append(
+            f"[{total_stars:,} ★](https://github.com/{OWNER}?tab=repositories)"
         )
-    else:
-        badges.append(
-            f'  <a href="https://github.com/{OWNER}?tab=repositories"><img src="https://img.shields.io/badge/License-MIT-27272a?style=for-the-badge&amp;labelColor=18181b" height="26" alt="License — MIT"></a>'
-        )
-    badges.append(
-        '  <a href="https://shell-echo.github.io/"><img src="https://img.shields.io/badge/Self--Hosted-Zero_Lock--In-047857?style=for-the-badge&amp;labelColor=18181b" height="26" alt="Self-Hosted — Zero Lock-In"></a>'
-    )
-    return "<p>\n" + "\n".join(badges) + "\n</p>"
+    return " &nbsp;·&nbsp; ".join(items)
 
 
 def update_release_badges(text: str, releases: dict[str, str | None]) -> str:
     updated = text
-    for repo_name, display_name, _, _ in FEATURED_REPOS:
+    for repo_name, display_name, _, docs_url in FEATURED_REPOS:
         tag = releases.get(repo_name)
-        if not tag:
-            continue
-        escaped_tag = shields_escape(tag)
+        label_val = shields_escape(tag) if tag else "OVERVIEW"
+        alt_val = tag if tag else "Overview"
         pattern = re.compile(
-            rf'<a href="https://github\.com/{re.escape(OWNER)}/{re.escape(repo_name)}/releases/tag/[^"]+">'
-            r'<img src="https://img\.shields\.io/badge/Release-[^"]+-27272a\?style=for-the-badge&amp;labelColor=18181b" '
+            rf'<a href="{re.escape(docs_url)}">'
+            r'<img src="https://img\.shields\.io/badge/DOCS-[^"]+-27272a\?style=for-the-badge&amp;labelColor=18181b" '
             r'height="26" alt="[^"]+"></a>'
         )
         replacement = (
-            f'<a href="https://github.com/{OWNER}/{repo_name}/releases/tag/{tag}">'
-            f'<img src="https://img.shields.io/badge/Release-{escaped_tag}-27272a?style=for-the-badge&amp;labelColor=18181b" '
-            f'height="26" alt="{display_name} Release {tag}"></a>'
+            f'<a href="{docs_url}">'
+            f'<img src="https://img.shields.io/badge/DOCS-{label_val}-27272a?style=for-the-badge&amp;labelColor=18181b" '
+            f'height="26" alt="{display_name} Docs {alt_val}"></a>'
         )
         updated = pattern.sub(replacement, updated, count=1)
     return updated
@@ -649,9 +644,9 @@ def main() -> int:
     try:
         updated = replace_block(
             original,
-            TOP_BADGES_START,
-            TOP_BADGES_END,
-            build_top_badges(len(FEATURED_REPOS), total_stars),
+            TOP_NAV_START,
+            TOP_NAV_END,
+            build_top_nav(total_stars),
         )
         updated = update_release_badges(updated, releases)
         updated = replace_block(

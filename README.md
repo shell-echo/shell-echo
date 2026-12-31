@@ -2,31 +2,19 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-    <img src="assets/header-dark.svg" width="100%" alt="shell-echo · Quiet shell. Loud echo. Minimal, fast, verifiable software — built for the joy of engineering.">
+    <img src="assets/header-dark.svg" width="100%" alt="shell-echo · Quiet shell. Loud echo. Minimal, verifiable software — built to hold up.">
   </picture>
 </a>
 
-**Independent builder. Obsessed with clean architecture, zero bloat, and software that actually holds up.**
+**Independent builder. Clean architecture, zero bloat, software that holds up.**
 
-Here are the open-source projects I'm actively shipping right now — always leaving room for whatever sparks curiosity next.
+<!-- TOP_NAV:START -->
+[Docs ↗](https://shell-echo.github.io/) &nbsp;·&nbsp; [Veronica](https://github.com/shell-echo/veronica) &nbsp;·&nbsp; [Sandbox](https://github.com/shell-echo/sandbox) &nbsp;·&nbsp; [Browser Client](https://github.com/shell-echo/browser-client-monorepo)
+<!-- TOP_NAV:END -->
 
-<!-- TOP_BADGES:START -->
-<p>
-  <a href="https://shell-echo.github.io/"><img src="https://img.shields.io/badge/Docs_Portal-shell--echo.github.io-059669?style=for-the-badge&amp;labelColor=18181b" height="26" alt="Docs Portal — shell-echo.github.io"></a>
-  <a href="#01--veronica"><img src="https://img.shields.io/badge/Featured-3_Projects-27272a?style=for-the-badge&amp;labelColor=18181b" height="26" alt="Featured — 3 Projects"></a>
-  <a href="https://github.com/shell-echo?tab=repositories"><img src="https://img.shields.io/badge/License-MIT-27272a?style=for-the-badge&amp;labelColor=18181b" height="26" alt="License — MIT"></a>
-  <a href="https://shell-echo.github.io/"><img src="https://img.shields.io/badge/Self--Hosted-Zero_Lock--In-047857?style=for-the-badge&amp;labelColor=18181b" height="26" alt="Self-Hosted — Zero Lock-In"></a>
-</p>
-<!-- TOP_BADGES:END -->
+<br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider-dark.svg" width="100%" alt="">
-</picture>
-
-## 01 · Veronica
-
+<a id="veronica"></a>
 <a href="https://github.com/shell-echo/veronica">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-veronica-dark.png">
@@ -35,24 +23,16 @@ Here are the open-source projects I'm actively shipping right now — always lea
   </picture>
 </a>
 
-**Self-hosted multi-tenant AI Agent platform & OpenAI/MCP gateway.** Atomic pre-call token-budget circuit breakers, server-enforced HITL tool approvals, a 4-SPA Web Studio, and a zero-dependency Python + Go offline audit witness.
+Atomic pre-call token-budget circuit breakers, server-enforced HITL approvals, a 4-SPA Web Studio, and an offline Go audit witness.
 
 <p>
-  <a href="https://github.com/shell-echo/veronica"><img src="https://img.shields.io/badge/%E2%96%B6_Open_Repo-Veronica-059669?style=for-the-badge&amp;labelColor=18181b" height="26" alt="Open Veronica Repository"></a>
-  <a href="https://shell-echo.github.io/veronica/"><img src="https://img.shields.io/badge/Docs-Quickstart-047857?style=for-the-badge&amp;labelColor=18181b" height="26" alt="Veronica Docs Quickstart"></a>
-  <a href="https://github.com/shell-echo/veronica/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/Release-v0.1.0-27272a?style=for-the-badge&amp;labelColor=18181b" height="26" alt="Veronica Release v0.1.0"></a>
-  <a href="https://github.com/shell-echo/veronica/pkgs/container/veronica"><img src="https://img.shields.io/badge/GHCR-Docker-27272a?style=for-the-badge&amp;labelColor=18181b" height="26" alt="Veronica GHCR Docker Image"></a>
-  <a href="https://github.com/shell-echo/veronica"><img src="https://img.shields.io/badge/Zero--Dep_Core-27272a?style=for-the-badge" height="26" alt="Zero-Dep Core"></a>
+  <a href="https://github.com/shell-echo/veronica"><img src="https://img.shields.io/badge/%E2%96%B6_EXPLORE_VERONICA-059669?style=for-the-badge" height="26" alt="Explore Veronica"></a>
+  <a href="https://shell-echo.github.io/veronica/"><img src="https://img.shields.io/badge/DOCS-v0.1.0-27272a?style=for-the-badge&amp;labelColor=18181b" height="26" alt="Veronica Docs v0.1.0"></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider-dark.svg" width="100%" alt="">
-</picture>
+<br/>
 
-## 02 · Sandbox
-
+<a id="sandbox"></a>
 <a href="https://github.com/shell-echo/sandbox">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-sandbox-dark.png">
@@ -61,24 +41,16 @@ Here are the open-source projects I'm actively shipping right now — always lea
   </picture>
 </a>
 
-**Zero-trust composable Linux containers for AI Agents.** Start from a 13 MiB coding base with zero idle RAM, attach 30fps cloud desktops, Chrome, VS Code, or Jupyter on demand, and revoke active grants mid-session.
+Composable zero-trust Linux containers that attach cloud desktops, Chrome, VS Code, or Jupyter on demand and revoke active grants mid-session.
 
 <p>
-  <a href="https://github.com/shell-echo/sandbox"><img src="https://img.shields.io/badge/%E2%96%B6_Open_Repo-Sandbox-059669?style=for-the-badge&amp;labelColor=18181b" height="26" alt="Open Sandbox Repository"></a>
-  <a href="https://shell-echo.github.io/sandbox/"><img src="https://img.shields.io/badge/Docs-Quickstart-047857?style=for-the-badge&amp;labelColor=18181b" height="26" alt="Sandbox Docs Quickstart"></a>
-  <a href="https://github.com/shell-echo/sandbox/releases/tag/v1.1.0"><img src="https://img.shields.io/badge/Release-v1.1.0-27272a?style=for-the-badge&amp;labelColor=18181b" height="26" alt="Sandbox Release v1.1.0"></a>
-  <a href="https://github.com/shell-echo/sandbox"><img src="https://img.shields.io/badge/Base-13_MiB-27272a?style=for-the-badge&amp;labelColor=18181b" height="26" alt="13 MiB Base Image"></a>
-  <a href="https://github.com/shell-echo/sandbox"><img src="https://img.shields.io/badge/MCP_Native-27272a?style=for-the-badge" height="26" alt="MCP Native"></a>
+  <a href="https://github.com/shell-echo/sandbox"><img src="https://img.shields.io/badge/%E2%96%B6_EXPLORE_SANDBOX-059669?style=for-the-badge" height="26" alt="Explore Sandbox"></a>
+  <a href="https://shell-echo.github.io/sandbox/"><img src="https://img.shields.io/badge/DOCS-v1.1.0-27272a?style=for-the-badge&amp;labelColor=18181b" height="26" alt="Sandbox Docs v1.1.0"></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider-dark.svg" width="100%" alt="">
-</picture>
+<br/>
 
-## 03 · Browser Client
-
+<a id="browser-client"></a>
 <a href="https://github.com/shell-echo/browser-client-monorepo">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-browser-client-dark.png">
@@ -87,30 +59,36 @@ Here are the open-source projects I'm actively shipping right now — always lea
   </picture>
 </a>
 
-**Unified TypeScript monorepo for Next.js, React admin & Chrome/Edge MV3 extensions.** Ships shared shadcn/ui components, exact-origin document grants over native Chrome Ports, and 18 MCP/OpenAI/LangChain browser tools.
+Unified TypeScript monorepo shipping Next.js, React admin, and MV3 extensions with exact-origin document grants and 18 MCP/OpenAI browser tools.
 
 <p>
-  <a href="https://github.com/shell-echo/browser-client-monorepo"><img src="https://img.shields.io/badge/%E2%96%B6_Open_Repo-Browser_Client-059669?style=for-the-badge&amp;labelColor=18181b" height="26" alt="Open Browser Client Repository"></a>
-  <a href="https://shell-echo.github.io/browser-client/"><img src="https://img.shields.io/badge/Docs-Quickstart-047857?style=for-the-badge&amp;labelColor=18181b" height="26" alt="Browser Client Docs Quickstart"></a>
-  <a href="https://github.com/shell-echo/browser-client-monorepo"><img src="https://img.shields.io/badge/Next_16_%C2%B7_Vite_8_%C2%B7_MV3-27272a?style=for-the-badge" height="26" alt="Next 16 · Vite 8 · MV3"></a>
-  <a href="https://github.com/shell-echo/browser-client-monorepo"><img src="https://img.shields.io/badge/18_MCP_Tools-27272a?style=for-the-badge" height="26" alt="18 MCP Tools"></a>
+  <a href="https://github.com/shell-echo/browser-client-monorepo"><img src="https://img.shields.io/badge/%E2%96%B6_EXPLORE_BROWSER_CLIENT-059669?style=for-the-badge" height="26" alt="Explore Browser Client"></a>
+  <a href="https://shell-echo.github.io/browser-client/"><img src="https://img.shields.io/badge/DOCS-OVERVIEW-27272a?style=for-the-badge&amp;labelColor=18181b" height="26" alt="Browser Client Docs Overview"></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider-dark.svg" width="100%" alt="">
-</picture>
+<br/>
 
-## How They Connect
+<p>
+  <a href="https://shell-echo.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+      <img src="assets/stack-dark.svg" width="100%" alt="How They Connect — Browser Client, Veronica, and Sandbox connected over Native Ports and MCP/API, backed by the Docs Portal and Next Experiments.">
+    </picture>
+  </a>
+</p>
 
-<a href="https://shell-echo.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-    <img src="assets/stack-dark.svg" width="100%" alt="How They Connect — Composable AI Agent Stack: Browser Client (Client Surface) <-> Veronica (Governance Plane) <-> Sandbox (Execution Plane), backed by Unified Docs Portal and Next Experiments open slot.">
-  </picture>
-</a>
+<br/>
+
+<p>
+  <a href="https://github.com/shell-echo?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
+      <img src="assets/activity-dark.svg" width="100%" alt="Signal Telemetry — 52-Week Commit Pulse across shell-echo public source repositories.">
+    </picture>
+  </a>
+</p>
 
 <details>
 <summary><b>Engineering Principles &amp; Repository Index</b></summary>
@@ -148,24 +126,14 @@ Here are the open-source projects I'm actively shipping right now — always lea
 
 </details>
 
-<a href="https://github.com/shell-echo?tab=repositories">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
-    <img src="assets/activity-dark.svg" width="100%" alt="Signal Telemetry — 52-Week Commit Pulse across shell-echo public source repositories.">
-  </picture>
-</a>
+<br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider-dark.svg" width="100%" alt="">
-</picture>
-
-<a href="https://shell-echo.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-    <img src="assets/footer-dark.svg" width="100%" alt="If these open-source systems help your engineering work, a star goes a long way. Still at 99%, shipping anyway. Built in the open under MIT — explore shell-echo.github.io.">
-  </picture>
-</a>
+<p>
+  <a href="https://shell-echo.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+      <img src="assets/footer-dark.svg" width="100%" alt="If these open-source systems help your engineering work, a star goes a long way. Still at 99%, shipping anyway. Built in the open under MIT — explore shell-echo.github.io.">
+    </picture>
+  </a>
+</p>
