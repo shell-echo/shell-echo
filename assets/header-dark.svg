@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 248" width="1300" height="248" role="img" aria-labelledby="title desc">
-  <title id="title">shell-echo · Build sharp. Ship in the open.</title>
-  <desc id="desc">shell-echo profile header — minimal, fast, verifiable open-source software, showcasing Veronica, Sandbox, and Browser Client.</desc>
+  <title id="title">shell-echo · Quiet shell. Loud echo.</title>
+  <desc id="desc">shell-echo profile header — Quiet shell. Loud echo. Minimal, fast, verifiable open-source software, showcasing Veronica, Sandbox, and Browser Client.</desc>
   <style>
     @keyframes beamTop {
       0% { transform: translateX(-440px); opacity: 0; }
@@ -221,7 +221,7 @@
     <text x="1256" y="57" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.2"><tspan fill="#34d399">▪ </tspan>BUILD · VERIFY · SHIP</text>
 
     <!-- Main Mission -->
-    <text x="466" y="103" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.75">Build sharp. Ship in the open.</text>
+    <text x="466" y="103" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.75">Quiet shell. Loud echo.</text>
     <rect class="accent-line" x="466" y="116" width="164" height="2.4" rx="1.2" fill="url(#laserBar)"/>
     <text x="466" y="145" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400">Minimal, fast, verifiable software — built for the joy of engineering.</text>
 

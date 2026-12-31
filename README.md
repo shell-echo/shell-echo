@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-    <img src="assets/header-dark.svg" width="100%" alt="shell-echo · Build sharp. Ship in the open. Minimal, fast, verifiable software — built for the joy of engineering.">
+    <img src="assets/header-dark.svg" width="100%" alt="shell-echo · Quiet shell. Loud echo. Minimal, fast, verifiable software — built for the joy of engineering.">
   </picture>
 </a>
 
