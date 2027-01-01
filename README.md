@@ -109,7 +109,7 @@ Unified TypeScript monorepo shipping Next.js, React admin, and MV3 extensions wi
 | [`aliyun-number-auth`](https://github.com/shell-echo/aliyun-number-auth) | Dart | 2026-11-02 | Flutter plugin for Alibaba Cloud Number Auth SDK |
 | [`python-server-template`](https://github.com/shell-echo/python-server-template) | Python | 2026-03-10 | A python server template. |
 
-<sub>Synced `2026-12-31 UTC` · `104` docs indexed on [`shell-echo.github.io`](https://shell-echo.github.io/) ([source](https://github.com/shell-echo/shell-echo.github.io))</sub>
+<sub>Synced `2027-01-01 UTC` · `104` docs indexed on [`shell-echo.github.io`](https://shell-echo.github.io/) ([source](https://github.com/shell-echo/shell-echo.github.io))</sub>
 <!-- ECOSYSTEM_STATS:END -->
 
 </details>
